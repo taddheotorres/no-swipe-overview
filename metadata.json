@@ -2,6 +2,11 @@
   "name": "No Swipe Overview",
   "description": "Bloquea el gesto de swipe que abre el overview. Usa ArcMenu u otro lanzador para tus apps.",
   "uuid": "no-swipe-overview@thiz",
-  "shell-version": ["48"],
-  "version": 1
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version": 2
 }
